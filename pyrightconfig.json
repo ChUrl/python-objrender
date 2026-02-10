@@ -1,0 +1,6 @@
+{
+    "reportUnknownMemberType": false,
+    "reportUnknownArgumentType": false,
+    "reportUnknownVariableType": false,
+    "reportAny": false,
+}
